@@ -15,5 +15,7 @@
 **Наследие мобайл-эры**
 
 ![Flutter](https://img.shields.io/badge/Flutter-24292F) ![Dart](https://img.shields.io/badge/Dart-24292F) ![App Store](https://img.shields.io/badge/App_Store-24292F) ![Google Play](https://img.shields.io/badge/Google_Play-24292F)
+
+
 ![Russia_Siberia_Kuzbass_300y](https://forthebadge.com/images/badges/winter-is-coming.svg)
 
