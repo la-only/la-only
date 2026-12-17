@@ -12,7 +12,7 @@
 
 ![Docker](https://img.shields.io/badge/Docker-24292F) ![Kubernetes](https://img.shields.io/badge/Kubernetes-24292F) ![Git](https://img.shields.io/badge/Git-24292F) ![CI/CD](https://img.shields.io/badge/CI/CD-24292F) ![Linux](https://img.shields.io/badge/Linux-24292F) ![Ansible](https://img.shields.io/badge/Ansible-24292F) ![TDD](https://img.shields.io/badge/TDD-24292F)
 
-**Наследие мобайл-эры (опционально)**
+**Наследие мобайл-эры**
 
 ![Flutter](https://img.shields.io/badge/Flutter-24292F) ![Dart](https://img.shields.io/badge/Dart-24292F) ![App Store](https://img.shields.io/badge/App_Store-24292F) ![Google Play](https://img.shields.io/badge/Google_Play-24292F)
 ![Russia_Siberia_Kuzbass_300y](https://forthebadge.com/images/badges/winter-is-coming.svg)
