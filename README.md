@@ -17,7 +17,7 @@
 ![Flutter](https://img.shields.io/badge/Flutter-24292F?style=for-the-badge) ![Dart](https://img.shields.io/badge/Dart-24292F?style=for-the-badge) ![App Store](https://img.shields.io/badge/App_Store-24292F?style=for-the-badge) ![Google Play](https://img.shields.io/badge/Google_Play-24292F?style=for-the-badge)
 
 
-<h3 align="center">The 35-Day Stealth Code Factory</h3>
+<h2 align="center">The 35-Day Stealth Code Factory</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/merged_PRs-690-brightgreen?style=for-the-badge&logo=git&logoColor=white" />
