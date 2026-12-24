@@ -67,7 +67,6 @@
 | **Stealth traces (AI trailers)** | **5.1%** (`philipp-spiess`) | **2.3–3.4%** (cleaned by convention) | **Stealthier than the quietest cohort leader** |
 | **Private power ratio** | Mostly public streams | **99.8% private** (3,624 restricted vs 8 public) | Dark factory: empty public profile, 851 PRs & 41 repos inside |
 
----
 
 <p align="center">
   <img src="https://forthebadge.com/images/badges/winter-is-coming.svg" alt="winter-is-coming" />
