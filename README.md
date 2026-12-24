@@ -69,9 +69,6 @@
 
 ---
 
-
----
-
 <p align="center">
   <img src="https://forthebadge.com/images/badges/winter-is-coming.svg" alt="winter-is-coming" />
 </p>
