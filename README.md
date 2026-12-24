@@ -12,7 +12,7 @@
 
 ![Docker](https://img.shields.io/badge/Docker-24292F?style=for-the-badge) ![Kubernetes](https://img.shields.io/badge/Kubernetes-24292F?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-24292F?style=for-the-badge) ![CI/CD](https://img.shields.io/badge/CI%2FCD-24292F?style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-24292F?style=for-the-badge) ![Ansible](https://img.shields.io/badge/Ansible-24292F?style=for-the-badge) ![TDD](https://img.shields.io/badge/TDD-24292F?style=for-the-badge)
 
-**Наследие мобайл-эры**
+**Legacy of the Mobile Era**
 
 ![Flutter](https://img.shields.io/badge/Flutter-24292F?style=for-the-badge) ![Dart](https://img.shields.io/badge/Dart-24292F?style=for-the-badge) ![App Store](https://img.shields.io/badge/App_Store-24292F?style=for-the-badge) ![Google Play](https://img.shields.io/badge/Google_Play-24292F?style=for-the-badge)
 
